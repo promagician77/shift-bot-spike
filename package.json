@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
-    "start": "node src/bot.mjs",
+    "start": "node init && node src/bot.mjs",
     "check": "node scripts/checks.mjs"
   },
   "dependencies": {
